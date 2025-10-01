@@ -1,0 +1,29 @@
+{
+  "name": "golden-hosting-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for Pterodactyl panel management",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "debug": "NODE_ENV=development node bot.js",
+    "backup": "zip -r backup.zip . --exclude \"*/node_modules/*\" \"*/.npm/*\" \"*/npm/*\" \"*/.cache/*\" \"*.log\" \"package-lock.json\" \"yarn.lock\" \".env\"",
+    "test-ping": "node -e 'console.log(\"Uptime test:\", process.uptime())'"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "chalk": "^4.1.2",
+    "node-telegram-bot-api": "^0.61.0",
+    "ssh2": "^1.14.0",
+    "diskusage": "^1.1.3",
+    "os-utils": "0.0.14"
+  },
+  "engines": {
+    "node": ">=16.x"
+  },
+  "keywords": [
+    "pterodactyl",
+    "telegram",
+    "bot",
+    "hosting"
+  ]
+}
